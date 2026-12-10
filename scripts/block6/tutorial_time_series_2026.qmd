@@ -26,7 +26,7 @@ In order to do this, we will use three different climatic time series from Freib
 1.  temperature (2m above ground)
 2.  precipitation
 
-More climate time series for Germany can be downloaded from the Climate Data Center (CDC): <https://cdc.dwd.de/portal/>. Streamflow data can be ordered from the Landesanstalt für Umwelt Baden-Württemberg (LUBW): <https://www.lubw.baden-wuerttemberg.de/wasser/pegel-und-datendienst> or downloaded from the 'Pegelportal': <http://www.pegelportal.de/datendownload/>. 
+More climate time series for Germany can be downloaded from the Climate Data Center (CDC): <https://cdc.dwd.de/portal/>. Streamflow data can be ordered from the Landesanstalt für Umwelt Baden-Württemberg (LUBW): <https://www.lubw.baden-wuerttemberg.de/wasser/pegel-und-datendienst> or downloaded from the 'Pegelportal': <http://www.pegelportal.de/datendownload/>.
 
 ## Load some useful packages and define different function
 
@@ -116,7 +116,6 @@ plot(ts(data=data_T$TT_TU[(90*24):(120*24)], start=c(2018, 4,1), frequency=365*2
 ## Definition of a time series
 
 A time series is a sequence of random variables, $x_1$, $x_2$, $x_3$, ... , where the random variable $x_1$ denotes the value taken by the series at the first time point, the variable $x_2$ denotes the value for the second time period, $x_3$ denotes the value for the third time period and so on. Depending on the phenomena, time series show varying degrees of smoothness, which depends on how values at different time steps are correlated, i.e. how a value at time step $t$, $x_t$, is related to values at previous time steps e.g. $x_{t-1}$ or $x_{t-2}$.
-
 
 ### generate daily max/min/avg values
 
@@ -427,6 +426,7 @@ abline(lm_max , col="red")
 loes <- loess(year$max ~ year$date)
 points(year$date, predict(loes),  typ="l", lwd=2)
 ```
+
 ### Change point tests
 
 There exist both parametric and non-parametric change point tests to identify changes in mean and/or variance. Parametric methods assume the data are independent and identically distributed, and can be described by a particular statistical distribution, which is very often the normal distribution. However, geo-environmental data may not necessarily be normally distributed. Nonparametric methods still have the iid assumption but do not assume a particular distribution and are more robust towards outliers. Available tests include the pruned exact linear time method (PELT), binary segmentation, the Pettitt test, or the Mann-Whitney test for change points. We are here going to apply the Pettitt and AMOC tests to our Drance time series.

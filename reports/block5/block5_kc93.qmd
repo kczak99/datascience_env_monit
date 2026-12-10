@@ -114,6 +114,8 @@ CA-Gro, CZ-RAJ, FR-Aur, and JP-Spp had yearly mean temperatures significantly ab
 
 No DHEED correlation was statistically significant after Holm correction. CA-Gro and FR-Aur showed positive, weak correlations, whereas CZ-RAJ showed a negative, weak correlation. Thus, the positive correlation expected by the hypothesis was observed in two towers, but only without statistical support, and the opposite direction occurred at one tower. JP-Spp and US-Ro4 could not be tested because no DHEED event was recorded during their FLUXNET measurement periods. These small and inconsistent associations do not establish a relationship between annual temperature anomalies and DHEED events.
 
+The tower flux footprint is roughly 100 m–1 km, much smaller than the WorldClim pixels (about 9 km × 5–7 km) and DHEED cells (about 28 km × 18–21 km) sampled here. These gridded data therefore provide broad-scale context, not exact conditions across the area contributing to tower measurements. Local differences in land cover, elevation, or microclimate may add uncertainty, so site-level comparisons should be interpreted cautiously.
+
 With more time or data, this analysis should use longer, overlapping site records, count DHEED events within an area-weighted buffer around each tower, and test event thresholds or alternative extreme-event definitions. It would also benefit from a formal trend test and a sensitivity analysis comparing FLUXNET annual means with daily or monthly tower anomalies.
 
 # Data and Citations
